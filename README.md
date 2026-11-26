@@ -48,4 +48,5 @@ Code from these projects belongs to the research teams and is not public.
 
 **Methods:** quasi-experimental designs, panel econometrics, PPML gravity models,
 partial identification, geospatial analysis, text as data, survey design, CGE modelling.
+
 **Tools:** Stata, R, Python, QGIS, LaTeX, Typst, Quarto, GAMS, Git.
