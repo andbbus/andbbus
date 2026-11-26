@@ -26,14 +26,17 @@ discourse, using geospatial, survey and panel data and text as data.
 
 ### Research assistance
 
-- **Chair of International Economic Policy, University of Göttingen** (since 2026).
-  Beneficiary outcomes of a reforestation programme in Madagascar; harmonising Indonesian
-  administrative boundaries across years; harmonising household rosters across ten survey
-  waves in two countries.
-- **University of Florence**, with Prof. Mauro Lanati (2026). Student-level microdata for a
-  study of migration and brain drain/gain.
-- **University of Rome Tor Vergata**, with Prof. Tiziano Arduini (2025–2026). An empirical
-  application of partial identification methods, including its full replication package.
+- **Chair of International Economic Policy, University of Göttingen** (since April 2026).
+  Co-authoring a KfW-commissioned study of beneficiary outcomes of a reforestation programme
+  in Madagascar; a crosswalk of Indonesian village codes across 2010–2021, with a web-based
+  GIS tool for manual matching; harmonised household rosters across ten waves of the
+  Thailand Vietnam Socio Economic Panel (TVSEP).
+- **University of Florence**, with Prof. Mauro Lanati (April–August 2026). A student-level
+  schooling dataset built from French administrative records, for a study of migration and
+  brain drain/gain.
+- **University of Rome Tor Vergata**, with Prof. Tiziano Arduini (September 2025 – April 2026).
+  Data and code for an empirical application of partial identification methods, delivered as
+  a full replication package.
 
 Code from these projects belongs to the research teams and is not public.
 
@@ -46,7 +49,8 @@ Code from these projects belongs to the research teams and is not public.
 
 ### Methods and tools
 
-**Methods:** quasi-experimental designs, panel econometrics, PPML gravity models,
-partial identification, geospatial analysis, text as data, survey design, CGE modelling.
+**Methods:** quasi-experimental methods (DiD, IV, RDD), PPML gravity models, panel
+econometrics, non-parametric partial identification, geospatial analysis, text as data,
+survey design, CGE modelling.
 
 **Tools:** Stata, R, Python, QGIS, LaTeX, Typst, Quarto, GAMS, Git.
