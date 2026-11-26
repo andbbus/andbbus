@@ -17,7 +17,7 @@ discourse, using geospatial, survey and panel data and text as data.
   health zones, built from OCHA, ACLED and IPIS data.
 - **[Media sentiment on the Iran–Israel conflict](https://github.com/andbbus/war-sentiment)**
   · [report](https://andbbus.github.io/war-sentiment/analysis/report.html).
-  3,258 articles from outlets in 10 countries and Al Jazeera, January–April 2026, collected
+  3,138 articles from 35 outlets in 10 countries and Al Jazeera, January–April 2026, collected
   through GDELT and scored with a multilingual XLM-RoBERTa model. Python and R.
 - **[The 2026 Italian judicial reform referendum](https://github.com/andbbus/referendum)**
   · [paper](https://andbbus.github.io/referendum/).
