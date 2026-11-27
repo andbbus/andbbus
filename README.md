@@ -19,10 +19,6 @@ discourse, using geospatial, survey and panel data and text as data.
   · [report](https://andbbus.github.io/war-sentiment/analysis/report.html).
   3,138 articles from 35 outlets in 10 countries and Al Jazeera, January–April 2026, collected
   through GDELT and scored with a multilingual XLM-RoBERTa model. Python and R.
-- **[The 2026 Italian judicial reform referendum](https://github.com/andbbus/referendum)**
-  · [paper](https://andbbus.github.io/referendum/).
-  Sentiment and framing in 4,897 Reddit and news documents around the vote: lexicon and
-  dictionary measures, an event-window design and changepoint detection. R.
 
 ### Research assistance
 
