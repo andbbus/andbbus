@@ -23,7 +23,7 @@ discourse, using geospatial, survey and panel data and text as data.
 ### Research assistance
 
 - **Chair of International Economic Policy, University of Göttingen** (since April 2026).
-  Co-authoring a KfW-commissioned study of beneficiary outcomes of a reforestation programme
+  Co-authoring a study of beneficiary outcomes of PLAE III reforestation programme
   in Madagascar; a crosswalk of Indonesian village codes across 2010–2021, with a web-based
   GIS tool for manual matching; harmonised household rosters across ten waves of the
   Thailand Vietnam Socio Economic Panel (TVSEP).
